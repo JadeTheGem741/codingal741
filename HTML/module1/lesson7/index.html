@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <h1>doki doki doktor appointment</h1>
+    <p>fill the form to book your appointment with a doctor</p>
+    <form>
+        <fieldset>
+            <legend>personal details</legend>
+            <label>your name</label><br>
+            <input type="text" placeholder="enter your full name"><br>
+            <label>patient id</label><br>
+             <input type="password" placeholder="enter secret id"><br>
+             <label>date of birth</label><br>
+             <input type="date"><br>
+        </fieldset> 
+        <fieldset>
+            <legend>visit</legend>
+            <label>chose your doctor</label>
+            <select>
+                <option value="">select a doctor</option><br>
+                <option value="sayori">doctor sayori</option><br>
+                <option value="jhatka">dr jhatka</option><br>
+                <option value="natsuki">dr natsuki</option><br>
+            </select><br>
+            <label>why are you visting?</label>
+            <input type="radio"> fever 
+            <br>
+            <input type="radio"> tooth ache<br> 
+            <input type="radio"> stomach pain<br>
+            <label>notes for doctor</label><br>
+            <textarea placeholder="something doctor should know"></textarea>
+        </fieldset>
+        <fieldset>
+            <legend>days to visit</legend>
+            <input type="checkbox">monday <br><input type="checkbox">sunday<br><input type="checkbox">friday<br>
+        
+        </fieldset> <br>
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>
