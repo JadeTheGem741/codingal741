@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(12, 45, 75);
+    background-image:linear-gradient(to bottom, rgb(77, 9, 90),navy);
+    background-repeat: no-repeat;
+    background-position: top center;
+    color:bisque
+}
+.solar_radiation{
+    font-family: cursive;
+    background-image:linear-gradient(to right, rgb(186, 131, 207), coral);
+}
+.facts{
+    text-decoration: dotted;
+}
+.star{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    animation: twinkle 2s infinite alternate;
+}
+@keyframes twinkle{
+    from {
+        background-color: gold;
+    }
+    to{
+        background-color: white;
+    }
+}
